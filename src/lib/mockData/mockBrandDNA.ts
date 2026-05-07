@@ -1,0 +1,53 @@
+import { BrandDNA } from "@/types";
+
+export const mockBrandDNA: BrandDNA = {
+  id: "brand-lumi",
+  brandName: "Lumi Skincare",
+  website: "lumiskincare.com",
+  industry: "Beauty & Skincare",
+  description: "Science-backed skincare for sensitive, barrier-compromised skin.",
+  targetRegion: "United States",
+  primaryCustomerType: "Gen Z & Millennial Women",
+  toneOfVoice: ["warm", "clinical", "aspirational", "honest"],
+  colorPalette: [
+    { name: "Sage", hex: "#8FAF8F" },
+    { name: "Cream", hex: "#F5F0E8" },
+    { name: "Charcoal", hex: "#3D3D3D" },
+    { name: "Blush", hex: "#E8C5B0" },
+    { name: "Pearl", hex: "#F9F7F4" },
+  ],
+  typographyStyle: "Clean serif headlines, minimal sans-serif body",
+  visualStyle: "Soft textures, natural light, ingredient close-ups, real skin",
+  coreProducts: [
+    "Barrier Repair Serum",
+    "Gentle Hydration Toner",
+    "Protective Moisturizer SPF 30",
+    "Sensitive Skin Cleanser",
+    "Overnight Recovery Mask",
+  ],
+  valuePropPositions: [
+    "Clinically tested for sensitive skin",
+    "Barrier-first formulation philosophy",
+    "No greenwashing — real ingredients, real science",
+    "Accessible luxury pricing",
+    "Dermatologist co-developed",
+  ],
+  brandRules: [
+    { id: "r1", rule: "Do not sound overly salesy or pushy", type: "dont", locked: true },
+    { id: "r2", rule: "Avoid fear-based skin language ('fix your broken skin')", type: "dont", locked: true },
+    { id: "r3", rule: "Use ingredient education as core content pillar", type: "do", locked: true },
+    { id: "r4", rule: "Keep tone optimistic and expert — like a trusted friend with a lab coat", type: "do", locked: false },
+    { id: "r5", rule: "Show real skin textures, not heavily filtered imagery", type: "do", locked: false },
+    { id: "r6", rule: "Avoid 'girlboss' or 'boss babe' language", type: "dont", locked: true },
+    { id: "r7", rule: "Never overpromise results — use 'helps', 'supports', 'designed to'", type: "do", locked: false },
+    { id: "r8", rule: "Avoid aggressive transformation language ('completely transform your skin')", type: "dont", locked: false },
+  ],
+  audienceHypotheses: [
+    "Skews 17–32, digitally native, skin-curious",
+    "Over-exfoliation recovery is a key pain point",
+    "Trusts creators over celebrity endorsements",
+    "Values transparency about ingredients and sourcing",
+    "Skeptical of before/after imagery — prefers real reviews",
+  ],
+  generatedAt: new Date().toISOString(),
+};
